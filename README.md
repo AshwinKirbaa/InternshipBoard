@@ -1,5 +1,9 @@
 # Internship Board
 
+## Live deployment
+
+**Website:** [https://internship-board-nu.vercel.app/](https://internship-board-nu.vercel.app/)
+
 Internship Board is a responsive full-stack portfolio project. It aggregates current internships from official Greenhouse, Lever, and Ashby employer feeds while its Express REST API retains a separate SQLite CRUD collection with validation and pagination. EdVyro's five supplied records remain the final offline fallback.
 
 ## Features
@@ -154,9 +158,9 @@ The hosted API inserts any missing supplied seed records before each start. Exis
 
 SQLite persists locally. The included Render Blueprint uses a 1 GB persistent disk mounted at `/var/data` and a `DATABASE_PATH` on that disk. This requires an eligible paid Render plan; review current pricing before applying the Blueprint.
 
-Current project URLs from the earlier milestone:
+Current project URLs:
 
-- Frontend: <https://internship-board-two.vercel.app/>
+- Frontend: <https://internship-board-nu.vercel.app/>
 - API health: <https://internship-board-api-3497.onrender.com/health>
 
 ## Task 3: Secure Application Integration
